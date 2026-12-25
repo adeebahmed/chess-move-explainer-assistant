@@ -52,3 +52,5 @@ Thumbs.db
 
 # Backup files
 *.bak 
+# Project venv made by setup.sh
+.venv/

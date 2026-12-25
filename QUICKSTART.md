@@ -6,7 +6,7 @@ Get your Chess Move Explainer Assistant running in 3 minutes!
 
 1. **Install dependencies**:
    ```bash
-   pip install -r requirements.txt
+   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   (or ./setup.sh; Python 3.10+ or uv)
    ```
 
 2. **Install Stockfish** (if not already installed):
@@ -63,7 +63,7 @@ python cli.py "r1bqkbnr/pppppppp/n7/8/2B5/5N2/PPPPPPPP/RNBQK2R b KQkq - 0 2" "e6
 - Get key from: https://platform.openai.com/api-keys
 
 **"Import errors"**
-- Run: `pip install -r requirements.txt`
+- Run: `.venv/bin/pip install -r requirements.txt` (or `./setup.sh`)
 
 ## 📚 What You Get
 

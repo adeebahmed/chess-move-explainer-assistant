@@ -12,7 +12,7 @@ A Python application that combines Stockfish chess engine analysis with GPT expl
 
 ## 📋 Prerequisites
 
-1. **Python 3.7+**
+1. **Python 3.10+** (or [uv](https://docs.astral.sh/uv/), which brings its own Python)
 2. **Stockfish Engine**: Download and install from [Stockfish website](https://stockfishchess.org/download/)
 3. **OpenAI API Key**: Get one from [OpenAI Platform](https://platform.openai.com/api-keys)
 
@@ -21,7 +21,7 @@ A Python application that combines Stockfish chess engine analysis with GPT expl
 1. **Clone or download this project**
 2. **Install dependencies**:
    ```bash
-   pip install -r requirements.txt
+   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   (or ./setup.sh; Python 3.10+ or uv)
    ```
 
 3. **Configure environment variables**:
